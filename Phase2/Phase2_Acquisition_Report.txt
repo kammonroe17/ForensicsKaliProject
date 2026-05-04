@@ -1,0 +1,19 @@
+PHASE 2: FORENSIC ACQUISITION REPORT
+Target System:
+
+Kali Linux virtual machine environment used for controlled forensic simulation.
+
+Data Acquired:
+System logs (simulated activity timeline)
+Network activity (conceptual/observed behavior)
+Executable artifacts (simulated malware file)
+Tools Used:
+Linux terminal utilities (cat, ls, mkdir)
+Autopsy (attempted evidence ingestion)
+Acquisition Summary:
+
+Due to storage limitations, full disk imaging was not retained. Logical forensic data and simulated artifacts were used instead.
+
+Integrity:
+
+Hash verification was performed earlier during disk imaging phase to confirm evidence integrity.

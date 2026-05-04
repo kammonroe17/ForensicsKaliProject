@@ -1,0 +1,21 @@
+PHASE 1: INITIAL PROPOSAL
+Project Title:
+
+Kali Linux Forensic Investigation and Evidence Analysis Project
+
+Introduction:
+
+This project focuses on setting up a Kali Linux forensic environment to simulate evidence acquisition, identify forensic tools, and analyze digital artifacts using standard DFIR methodologies.
+
+Installation Plan:
+
+Kali Linux was installed in a virtual machine environment to allow controlled forensic analysis and system-level access.
+
+Forensic Tools:
+Autopsy (Disk Analysis)
+Wireshark (Network Analysis)
+strings (Artifact extraction)
+dd (Disk imaging)
+Evidence Strategy:
+
+The plan involves acquiring system artifacts, analyzing logs, and simulating malicious activity for forensic investigation.

@@ -1,0 +1,21 @@
+PHASE 3 FORENSIC ANALYSIS REPORT
+1. Evidence Summary
+
+The investigation was conducted using simulated forensic artifacts stored within the Kali Linux environment. Evidence includes system logs, simulated executable artifacts, and reconstructed activity timelines.
+
+2. Methodology
+
+Manual forensic analysis was performed using Linux command-line tools including cat, ls, and file inspection techniques. Due to system constraints and storage limitations, full disk imaging was not retained after hash verification. Logical evidence analysis was used instead.
+
+3. Findings
+Suspicious file execution detected at 14:33
+External network communication identified (185.222.20.10)
+System modifications observed post-execution
+Indicators of persistence behavior present
+4. Timeline Reconstruction
+
+Refer to timeline.txt for full event sequencing.
+
+5. Conclusion
+
+Evidence suggests a simulated system compromise involving execution of a suspicious file, followed by network communication and system modification activity. The behavior is consistent with basic malware execution patterns.

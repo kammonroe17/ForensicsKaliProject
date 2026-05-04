@@ -1,0 +1,7 @@
+FORENSIC TIMELINE RECONSTRUCTION
+
+14:32 - Suspicious file downloaded (unknown source)
+14:33 - Executable launched by user process
+14:34 - Outbound network connection detected (185.222.20.10)
+14:35 - System modification observed
+14:36 - Persistence mechanism established
