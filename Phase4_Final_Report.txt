@@ -1,0 +1,75 @@
+FINAL FORENSIC CASE REPORT – PHASE 4
+Project Title
+
+Kali Linux Forensic Investigation and Evidence Analysis (Full Lifecycle DFIR Simulation)
+
+A. Executive Summary (Non-Technical)
+
+This investigation simulated a digital forensic incident within a controlled Kali Linux environment. The objective was to demonstrate a complete forensic workflow including evidence acquisition, analysis, and reporting.
+
+A suspected malicious file execution was simulated, followed by system modifications and network activity indicating possible compromise behavior. Evidence was collected in the form of system logs, simulated executable artifacts, and reconstructed event timelines.
+
+The investigation concluded that the system exhibited behavior consistent with malware execution and unauthorized outbound communication. All findings are based on controlled simulation data for educational purposes.
+
+B. Incident Overview
+Environment: Kali Linux Virtual Machine
+Type of Investigation: Simulated forensic analysis
+Scenario: Execution of a suspicious file leading to system modification and network activity
+Scope: Local system logs, artifacts, and reconstructed timeline
+
+The simulated incident involved a user executing an unknown file, which triggered suspicious system behavior including external network communication and persistence indicators.
+
+C. Evidence Summary
+Evidence 1: System Log
+File: system.log
+Location: /forensics/target/
+Contents: Timestamped simulated activity events
+Purpose: Timeline reconstruction
+Evidence 2: Simulated Executable Artifact
+File: malware.exe
+Location: /forensics/target/
+Purpose: Represents suspicious executable behavior
+Evidence 3: Analysis Artifacts
+Timeline file: timeline.txt
+Findings file: findings.txt
+Purpose: Event correlation and analysis documentation
+Chain of Custody
+
+All evidence was created and preserved within a controlled virtual environment. File integrity was maintained using structured storage and controlled access.
+
+D. Methodology
+
+The investigation followed standard digital forensic procedures:
+
+Data collection using Linux command-line tools (cat, ls, mkdir)
+Evidence organization into structured directories
+Manual timeline reconstruction from system logs
+Analysis of simulated artifacts representing malware behavior
+
+Due to storage constraints, full disk imaging was not retained, and logical forensic analysis was used instead.
+
+E. Detailed Findings
+Suspicious file execution observed at simulated timestamp 14:33
+Outbound network communication detected to external IP (185.222.20.10)
+System modification behavior observed following execution
+Indicators of persistence activity present
+Sequence of events consistent with basic malware execution lifecycle
+
+The evidence suggests a progression from file execution to system compromise behavior within the controlled environment.
+
+F. Timeline Reconstruction
+14:32 – Suspicious file downloaded
+14:33 – Executable launched by user process
+14:34 – Outbound network connection detected
+14:35 – System modification observed
+14:36 – Persistence behavior established
+
+This timeline demonstrates a clear progression of simulated compromise activity.
+
+G. Conclusion and Assessment
+
+The simulated investigation indicates that the system experienced behavior consistent with malware execution, including file execution, system modification, and external communication.
+
+The evidence supports a structured compromise timeline within a controlled environment. This exercise demonstrates the full forensic lifecycle including preparation, acquisition, analysis, and reporting.
+
+Further investigation in a real-world scenario would include malware reverse engineering, deeper memory analysis, and external threat intelligence correlation.
